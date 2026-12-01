@@ -84,3 +84,7 @@ Cada colector es un archivo en `2-inventariar/colectores/` con `NAME`, `TRIGGERS
 ```
 
 Todos usan `botocore.stub.Stubber` o fixtures sintéticas: ningún test llama a AWS.
+
+## Licencia
+
+Código abierto bajo licencia MIT. Puedes usarlo, copiarlo y adaptarlo manteniendo el aviso de autoría. Ver LICENSE.
